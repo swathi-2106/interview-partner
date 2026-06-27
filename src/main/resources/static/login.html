@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Interview Partner</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<main class="auth-page">
+    <section class="auth-card">
+        <div class="brand">
+            <div class="brand-mark">IP</div>
+            <div>
+                <h1>Welcome back</h1>
+                <p>Sign in to continue your interview practice.</p>
+            </div>
+        </div>
+
+        <p class="message" aria-live="polite"></p>
+
+        <form id="loginForm">
+            <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+
+            <div class="field">
+                <label for="password">Password</label>
+                <input id="password" name="password" type="password" autocomplete="current-password" required>
+            </div>
+
+            <button class="primary-button" type="submit">Login</button>
+        </form>
+
+        <p class="form-footer">New here? <a href="/signup.html">Create an account</a></p>
+    </section>
+</main>
+<script src="/js/auth.js"></script>
+</body>
+</html>

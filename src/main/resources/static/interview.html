@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview | Interview Partner</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<main class="interview-page">
+    <div class="interview-shell">
+        <header class="interview-header">
+            <div>
+                <h1>AI Interview Practice</h1>
+                <p class="user-chip">Complete 5 questions to receive feedback.</p>
+            </div>
+            <a class="back-link" href="/home.html">Back to Home</a>
+        </header>
+
+        <section class="interview-grid">
+            <aside class="setup-panel">
+                <h2>Interview Setup</h2>
+                <div class="field">
+                    <label for="role">Role</label>
+                    <select id="role">
+                        <option>Java Developer</option>
+                        <option>Python Developer</option>
+                        <option>Backend Developer</option>
+                        <option>Frontend Developer</option>
+                        <option>Full Stack Developer</option>
+                        <option>HR Interview</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="topics">Topics</label>
+                    <input id="topics" type="text" value="Spring Boot,OOP,DBMS" placeholder="Spring Boot,OOP,DBMS">
+                </div>
+
+                <button id="startInterviewButton" class="primary-button" type="button">Start Interview</button>
+                <p id="statusMessage" class="message" aria-live="polite"></p>
+            </aside>
+
+            <section class="chat-panel">
+                <div id="chatLog" class="chat-log">
+                    <div class="chat-message ai">Select a role and topics, then start your interview.</div>
+                </div>
+
+                <div class="answer-area">
+                    <label for="answerInput">Your Answer</label>
+                    <textarea id="answerInput" placeholder="Type your answer here..." disabled></textarea>
+                    <div class="answer-actions">
+                        <button id="submitAnswerButton" class="compact-button" type="button" disabled>Submit Answer</button>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+        <section id="feedbackPanel" class="feedback-panel">
+            <h2>Final Feedback</h2>
+            <div id="feedbackContent" class="feedback-content"></div>
+            <div class="feedback-actions">
+                <button id="downloadPdfButton" class="download-button" type="button">Download PDF</button>
+            </div>
+        </section>
+    </div>
+</main>
+<script src="/js/interview.js"></script>
+</body>
+</html>
